@@ -22,6 +22,13 @@ Either commands, from Package Manager Console or .NET Core CLI, will download an
 
 ***
 
+### Change Default Serializer 
+By calling the `SerializerProvider.SetDefaultSerializer()` at the startup of your app you can change the default serializer.  
+[more info](https://github.com/SorenZ/Alamut.Extensions/wiki/Serialization)
+
+***
+
+
 ### [Distributed Cache Value Type Extensions](https://github.com/SorenZ/Alamut.Extensions/blob/master/src/Alamut.Extensions.Caching/Distributed/DistributedCacheValueTypeExtensions.cs)  
 
 Provides extension methods to set and get primitive data-types (powered by [BitConverter](https://docs.microsoft.com/en-us/dotnet/api/system.bitconverter?view=netcore-2.2))  
